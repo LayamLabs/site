@@ -12,7 +12,7 @@
 <header class="site"><a class="brand" href="../">Layam Labs</a></header>
 <main class="doc">
 <h1>Rosin Privacy Policy</h1>
-<p><strong>Version:</strong> 2026-11-21. <strong>Effective:</strong> 2026-11-21.<br>
+<p><strong>Version:</strong> 2026-12-02. <strong>Effective:</strong> 2026-12-02.<br>
 <strong>Applies to:</strong> Rosin for Android, package <code>com.rosin.app</code>.</p>
 <h2 id="1-who-we-are">1. Who we are</h2>
 <p>Rosin is a violin practice app published by <strong>Layam Labs</strong>, based in Bengaluru, India. In this policy &quot;we&quot; and &quot;us&quot; mean Layam Labs.</p>
@@ -82,7 +82,7 @@
 <p>Before it is sent, everything the app collected is cleaned: titles, file names, search text and similar free text are replaced by a note of their length, and the account-name part of file paths is replaced by a placeholder. A report is at most 50,000 bytes.</p>
 <p>Bug reports go to PostHog with the usage statistics. If usage statistics are off, or have not started, or the age range is under 13, the report is copied to your phone's clipboard instead and nothing is sent; you decide whether to paste it into an email to us.</p>
 <h3 id="6-3-scanning-sheet-music">6.3 Scanning sheet music</h3>
-<p>When you scan a page, the app sends the photo over HTTPS to our scanner, which reads the notes. The request carries the photo and a random number the app gets for this installation the first time you scan. If the scanner cannot read a line of music clearly, it may send an image of that line and the notes it read to Claude, an AI model from Anthropic, PBC, to check the notes. It sends nothing else about you (what Anthropic keeps is in section 10). If the age range is under 13 or not set, the app adds a flag to the request and the scanner sends nothing to Anthropic. The scanner acts on the flag and does not log or store it.</p>
+<p>When you scan a page, the app sends the photo over HTTPS to our scanner, which reads the notes. The request carries the photo and a random number the app gets for this installation the first time you scan. To read slurs, bowings, fingerings and ornaments, and to check parts it is unsure of, the service sends images of the staves and the notes it read to Claude, an AI model from Anthropic, PBC, which returns the markings and any corrections. It sends nothing else about you (what Anthropic keeps is in section 10). If the age range is under 13 or not set, the app adds a flag to the request and the scanner sends nothing to Anthropic. The scanner acts on the flag and does not log or store it.</p>
 <p>The scanner does not keep the photo or the notes. The scan is saved on your phone and stays there until you delete the piece. We keep a count of how many scans each installation has used, tied to the random installation number, with no photo and no music.</p>
 <p>On our website, when you are signed in, you can upload photos or a PDF of sheet music instead. They go to the same scanner, over HTTPS, and the page is never sent to Anthropic. The music it reads is saved to your account as a piece that only you, and the phones you sign in on, can see; we do not keep the photos. The count of scans is tied to your account instead of an installation number.</p>
 <h3 id="6-4-one-other-request">6.4 One other request</h3>
@@ -161,7 +161,7 @@
 <tr><td>Google</td><td>Sign-in: it learns that you signed in to Rosin</td><td>United States and elsewhere</td></tr>
 <tr><td>Cloudflare, Inc.</td><td>Account data, backups, class data and recordings (section 6.8)</td><td>Asia-Pacific location for the database and the recordings; a United States company</td></tr>
 <tr><td>Your teacher, if you join a class</td><td>What section 6.7 lists, and nothing else</td><td>A person, not a company of ours</td></tr>
-<tr><td>Anthropic, PBC</td><td>Images of lines of music the scanner could not read clearly, and the notes read from them, kept by Anthropic for up to 30 days, or up to 2 years if its safety systems flag them. Never for anyone under 13</td><td>United States</td></tr></tbody>
+<tr><td>Anthropic, PBC</td><td>Images of the staves of a scanned page, and the notes read from them, kept by Anthropic for up to 30 days, or up to 2 years if its safety systems flag them. Never for anyone under 13</td><td>United States</td></tr></tbody>
 </table></div>
 <p>PostHog, Modal, Anthropic and Cloudflare process data only on our instructions. Google runs the sign-in you ask for. A teacher receives what section 6.7 describes because you or your parent chose to join the class. We share data with no one else, and the app contains no advertising or tracking software from anyone else.</p>
 <p><strong>Transfers outside India.</strong> Usage statistics, bug reports and scanned photos are processed outside India, and account, backup, class data and recordings may be, as shown above. Section 16 of the DPDP Act allows this except to countries the Government of India restricts by notification.</p>
